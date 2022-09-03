@@ -46,3 +46,9 @@ This is not a Setting, this shows legal informations about Licenses and Packages
 ### Bottom Bar
 
 On this Screen there is also a Bottom Bar. But this time it's not a Navigation Bar. This Bar shows legal license Information about the App, as much as 3 Buttons, that lead to the Social Media of the Developer. Also there's a Button with which you can contact the Developer via E-mail.
+
+---
+
+## Desktop
+
+(still under Development)
