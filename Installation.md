@@ -1,7 +1,7 @@
 # App Installation Guide
 (Only available on Android)
 
-1. Download the App from the [Releases Section](https://github.com/Jules-sh/Reading_Diary/releases) of this repository.
+1. Download the App from the [Releases Section](https://github.com/Jules-sh/Reading-Diary/releases) of this repository.
 2. Find the App in your Files App
 3. Open your Settings App
 4. Find the Files App
