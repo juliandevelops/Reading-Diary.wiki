@@ -35,7 +35,7 @@ in Wishes or Entries.
 
 
 On the last three Screens, there was a second Button placed inside the App Bar.
-This Button opens the [Search Dialog]()
+This Button opens the [Search Dialog]().
 
 ---
 
