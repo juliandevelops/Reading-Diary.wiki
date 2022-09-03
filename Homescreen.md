@@ -33,6 +33,10 @@ Here you can add, manage, view and edit your Books.
 This is a very important part of the App, because you need these Books to refer to them
 in Wishes or Entries.
 
+
+On the last three Screens, there was a second Button placed inside the App Bar.
+This Button opens the [Search Dialog]()
+
 ---
 
 ## Desktop
