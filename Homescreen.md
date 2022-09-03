@@ -4,7 +4,7 @@
 ### Start
 
 When opening the App, the first thing you see is the Homescreen.
-- On top there's the App Bar with the Settings Icon, that leads you to the [Settings Screen.]()
+- On top there's the App Bar with the Settings Icon, that leads you to the [Settings Screen.](https://github.com/Jules-sh/Reading-Diary/wiki/Settings-Screen)
 - Underneath that, on top of the actual Screen, there are some statistic Boxes.
   - These show you the last Book you read, and how many Pages you read in conclusion of all Books.
 - After that, you can see up to the lsat 7 entries you added to the App.
